@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Jakub Baryła",
+    "position": "Nauczyciel"
+  },
+  {
+    "id": 2,
+    "name": "Jan Kowalski",
+    "position": "Dyrektor"
+  },
+  {
+    "id": 3,
+    "name": "Antoni Nowak",
+    "position": "Sprzątacz"
+  }
+]

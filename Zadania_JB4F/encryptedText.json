@@ -1,0 +1,6 @@
+{
+  "encryptionAlgorithm": "aes-256-cbc",
+  "iv": "24d845d8f278edb76b7924b30930a834",
+  "key": "7d68dfdc66df0ec617307b5b35d22a4b3df4b676c94866db54fab36299be4e20",
+  "encryptedText": "5fb5607328b01dc1441c2c210c553736"
+}
